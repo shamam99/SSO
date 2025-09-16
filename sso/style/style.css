@@ -1,0 +1,202 @@
+@font-face {
+
+font-family: 'Tajawal';
+
+src: url(/font/Tajawal/Tajawal-Regular.ttf);
+
+}
+
+@font-face {
+
+font-family: 'IdentityFont';
+
+src: url(/font/Quiverleaf/QuiverleafArabicCF-Regular.otf);
+
+}
+
+@font-face {
+
+font-family: 'Cairo';
+
+src: url(/font/Cairo/Cairo-VariableFont_slnt\,wght.ttf);
+
+}
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #ffffff;
+font-family: 'Tajawal';
+  overflow: hidden; 
+}
+
+header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1rem;
+}
+
+header .logo {
+  height: 80px;
+  max-width: 100%;
+}
+
+p {
+  font-size: 20px;
+}
+
+.center-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh; 
+  padding: 1rem;   
+}
+
+.custom-card {
+  width: 100%;
+  max-width: 600px; 
+}
+
+.content-box {
+  display: flex;      
+  flex-direction: column;
+  align-items: center;   
+  text-align: center;   
+  padding: 1.5rem;       
+}
+
+
+.card {
+  border-radius: 20px;
+  box-shadow: 0 0 10px #1F6631;
+  background-color: #166A45;
+  color: #ffffff;
+  border: none;
+  min-height: 500px; 
+  margin: auto;
+}
+
+.card-body img {
+  margin: 40px auto;
+}
+
+.text-brown {
+  color: #ffffff;
+}
+
+.h4 {
+  font-size: 1px;
+}
+
+.text-muted {
+  --bs-text-opacity: 1;
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+.icon-login {
+  width: 120px;
+  max-width: 50%;
+}
+
+.login-btn {
+  background: #F7FDF9;
+  border: 1px solid #104631;
+  color: #104631;
+  font-weight: bold;
+  transition: 0.3s;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 10px 20px;
+  width: 80%;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.login-btn:hover {
+  background: #104631;
+  color: #fff;
+}
+
+.login-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: url('/image/engraving.png') repeat-x;
+  background-size: cover;
+}
+
+.btn-icon {
+  width: 25px;
+  height: 25px;
+  margin-left: 10px;
+  vertical-align: middle;
+  margin-bottom: 200px;
+}
+
+.imglogin {
+  width: 30%;
+}
+
+.nic-logo {
+  width: 150px;
+  max-width: 70%;
+}
+
+.Asiramg {
+  width: 30%;
+  gap: 10px;
+}
+
+.footer {
+  margin-top: 150px;
+  font-size: 13px;
+  color: #104631;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+  .icon-login { width: 100px; }
+  .login-btn { font-size: 0.9rem; }
+  .btn-icon { width: 20px; height: 20px; }
+
+
+  .footer {
+    display: block !important;
+    margin-top: 2rem; 
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .icon-login { width: 80px; }
+  .login-btn { font-size: 0.85rem; }
+  .btn-icon { width: 18px; height: 18px; }
+
+  
+
+
+  .footer {
+    display: block !important;
+    margin-top: 2rem; 
+    font-size: 0.85rem;
+    text-align: center;
+  }
+}
